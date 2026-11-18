@@ -15,7 +15,7 @@
     "check": "bun scripts/check.js"
   },
   "devDependencies": {
-    "happy-dom": "^21.0.1",
+    "happy-dom": "21.0.4",
     "html-to-image": "1.11.13"
   },
   "dependencies": {
